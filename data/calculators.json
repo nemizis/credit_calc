@@ -1,0 +1,30 @@
+[
+  {
+    "key": "mortgage",
+    "title": "Ипотека",
+    "description": "Рассчитайте ежемесячный платёж для ипотеки.",
+    "rate": 9.6,
+    "fields": ["cost", "down_payment", "years"]
+  },
+  {
+    "key": "auto",
+    "title": "Автокредит",
+    "description": "Рассчитайте выгодный автокредит с фиксированной ставкой.",
+    "rate": 3.5,
+    "fields": ["cost", "down_payment", "years"]
+  },
+  {
+    "key": "consumer",
+    "title": "Потребительский кредит",
+    "description": "Подберите оптимальный ежемесячный платёж для потребительского кредита.",
+    "rate": 14.5,
+    "fields": ["cost", "down_payment", "years"]
+  },
+  {
+    "key": "pension",
+    "title": "Пенсионные накопления",
+    "description": "Оцените накопления на пенсию с ежемесячными взносами.",
+    "rate": 7.0,
+    "fields": ["balance", "monthly_contribution", "years"]
+  }
+]
